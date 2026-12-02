@@ -11,6 +11,7 @@
     box-shadow: none;
     font-family: Arial, sans-serif;
     flex-direction: column;
+    align-self: center; 
 }
 
 .inputGroup{
